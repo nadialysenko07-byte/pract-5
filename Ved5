@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Завдання 1 - Візитки</title>
+</head>
+<body>
+<script type="text/javascript">
+    // Запит особистих даних
+    var name = prompt('Введіть ваше ім\'я', "Твоє Ім'я"); 
+    var position = prompt('Введіть професію', "Computer Engineering student");
+    var phone = prompt('Введіть телефон', "067-000-00-00");
+
+    // Формування однієї комірки
+    var visitcard = '<table width="100%" border="0">'
+        + '<tr>'
+        + '<td align="center" valign="center"><img src="images/visit_card.gif"></td>'
+        + '<td align="center">'
+        + '<b>' + name + '</b><br>'
+        + '<i>' + position + '</i><br>'
+        + '<font color="blue">' + phone + '</font>'
+        + '</td>'
+        + '</tr>'
+        + '</table>';
+
+    // Створення сітки 12 рядків на 3 стовпці
+    document.write('<table width="100%" border="1" align="center" style="border-collapse: collapse;">');
+    for(var y = 0; y < 12; y++) {
+        document.write('<tr>');
+        for(var x = 0; x < 3; x++) {
+            document.write('<td align="center" style="border-style: dashed; border-width: thin; padding: 5px;">');
+            document.write(visitcard);
+            document.write('</td>');
+        }
+        document.write('</tr>');
+    }
+    document.write('</table>');
+</script>
+</body>
+</html>
